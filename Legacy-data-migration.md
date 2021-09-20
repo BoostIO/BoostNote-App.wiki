@@ -1,4 +1,6 @@
-Here's some scripts to migrate legacy data. If you don't know how to use the scripts below, pease join our slack and ping me(@rokt33r)
+Here's some scripts to migrate legacy data. If you don't know how to use the scripts below, please join our slack and send a DM to  me(@rokt33r)
+
+Boost Note Slack https://join.slack.com/t/boostnote-group/shared_invite/zt-cun7pas3-WwkaezxHBB1lCbUHrwQLXw
 
 # Legacy cloud data -> Local app data
 
