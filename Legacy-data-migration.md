@@ -1,3 +1,5 @@
+Here's some scripts to migrate legacy data. If you don't know how to use the scripts below, pease join our slack and ping me(@rokt33r)
+
 # Legacy cloud data -> Local app data
 
 Run the script below from console of the dev tools after modifying `$EXTRACT_DESTINATION_DIR`.
